@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f0f0f0;
+            padding: 50px;
+        }
+
+        .game {
+            background-color: white;
+            padding: 30px;
+            max-width: 350px;
+            margin: auto;
+            border-radius: 10px;
+        }
+
+        input {
+            padding: 10px;
+            width: 100px;
+        }
+
+        button {
+            padding: 10px 15px;
+            margin: 10px;
+            cursor: pointer;
+        }
+
+        #message {
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="game">
+        <h1>Number Guessing Game</h1>
+
+        <p>Guess a number between 1 and 100.</p>
+
+        <input type="number" id="guess" min="1" max="100">
+
+        <button onclick="checkGuess()">Guess</button>
+
+        <p id="message">Enter your guess!</p>
+
+        <p id="attempts">Attempts: 0</p>
+
+        <button onclick="restartGame()">Restart</button>
+    </div>
+
+    <script>
+        // Generate a random number
+        let randomNumber = Math.floor(Math.random() * 100) + 1;
+
+        let attempts = 0;
+
+        function checkGuess() {
+
+            let guess = Number(document.getElementById("guess").value);
+
+            let message = document.getElementById("message");
+
+            // Check if input is valid
+            if (guess < 1 || guess > 100 || document.getElementById("guess").value === "") {
+                message.textContent = "Please enter a number between 1 and 100.";
+                return;
+            }
+
+            attempts++;
+
+            if (guess === randomNumber) {
+                message.textContent = "Congratulations! You guessed it!";
+            }
+            else if (guess < randomNumber) {
+                message.textContent = "Too low! Try again.";
+            }
+            else {
+                message.textContent = "Too high! Try again.";
+            }
+
+            document.getElementById("attempts").textContent = "Attempts: " + attempts;
+        }
+
+        function restartGame() {
+            randomNumber = Math.floor(Math.random() * 100) + 1;
+            attempts = 0;
+
+            document.getElementById("guess").value = "";
+            document.getElementById("message").textContent = "Enter your guess!";
+            document.getElementById("attempts").textContent = "Attempts: 0";
+        }
+    </script>
+
+</body>
+</html>
