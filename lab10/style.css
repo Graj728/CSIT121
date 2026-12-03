@@ -7,6 +7,8 @@ body {
     margin: 2px;
     background-color: blanchedalmond;
     background-image: url("images.png");
+    background-repeat: no-repeat;
+    background-size: cover;
     
 }
 nav{
@@ -54,6 +56,7 @@ main, p, h1 {
     margin: 2px;
     background-color: aliceblue;
     border-radius: 8px;
+    
 }
 
 p {
