@@ -1,0 +1,55 @@
+* {
+    background-color: blanchedalmond;
+    color: darkblue;
+}
+body{
+    margin: 2px;
+   
+}
+
+nav {
+    display: fl
+    
+   
+}
+nav a {
+    display: block;
+    padding: 8px 18px;
+    color: rgb(90, 57, 33);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 20px;
+}
+ul {
+    list-style: none;
+}
+
+li {
+    display: inline-block;
+    padding: 4px;
+}
+ul:first-child{
+    padding: 0px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.current {
+    box-sizing: border-box;
+    border: 2px solidred;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+main,p,h1{
+    box-sizing: border-box;
+    padding: 2px 2px 2px 4px;
+    margin: 2px 2px ;
+    background-color: aliceblue;
+    border-radius: 8px;
+}
+p{
+    margin-bottom: 25px;
+}
