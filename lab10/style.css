@@ -1,16 +1,17 @@
 * {
-    background-color: blanchedalmond;
     color: darkblue;
-}
-body{
-    margin: 2px;
-   
+    box-sizing: border-box;
 }
 
-nav {
-    display: fl
+body {
+    margin: 2px;
+    background-color: blanchedalmond;
+    background-image: url("images.png");
     
-   
+}
+nav{
+    background-color: aqua;
+
 }
 nav a {
     display: block;
@@ -20,36 +21,41 @@ nav a {
     font-weight: bold;
     border-radius: 20px;
 }
+
 ul {
     list-style: none;
+    margin: 0;
+    padding: 0;
 }
 
 li {
     display: inline-block;
     padding: 4px;
 }
-ul:first-child{
-    padding: 0px;
-}
 
 a {
     text-decoration: none;
 }
 
-.current {
-    box-sizing: border-box;
-    border: 2px solidred;
+.current a {
+    border: 2px solid red;
     border-radius: 8px;
     font-weight: bold;
     text-decoration: underline;
+    background-color: yellow;
 }
-main,p,h1{
-    box-sizing: border-box;
+
+li a:hover{
+    background-color: orange;
+    border-radius: 8px;
+}
+main, p, h1 {
     padding: 2px 2px 2px 4px;
-    margin: 2px 2px ;
+    margin: 2px;
     background-color: aliceblue;
     border-radius: 8px;
 }
-p{
+
+p {
     margin-bottom: 25px;
 }
