@@ -1,39 +1,47 @@
+*{
+    margin-top: 3px;
+    margin-left: 3px;
+    margin-right: 3px;
+    margin-bottom: 2px;
+}
 body {
     margin: 0;
-    font-family: Georgia, serif;
-    color: rgb(90, 57, 33);
-    background-color: rgb(255, 248, 239);
+    font-family: Georgia, serif,Arial, Helvetica, sans-serif;
+    color: rgb(156, 81, 28);
+    background-color: white;
+    border-radius: 2rem;
 }
-
-/* header and navigation */
 header {
-    background-color: rgb(246, 224, 200);
-    border-bottom: 4px solid rgb(200, 121, 60);
+    background-color: rgb(250, 228, 194);
+    border: 4px solid rgb(200, 121, 60);
+    border-radius: 2em;
     padding: 10px 40px;
     overflow: hidden;
 }
-
 header p {
-    margin: 0;
+    margin: 2px;
     float: left;
 }
-
 #logo {
-    height: 80px;
+    height: 100px;
+    float: left;
+    position: relative;
+    left: -2em;
 }
+#logo:hover{
+    transform: scale(1.5) ;
 
+}
 nav ul {
     list-style: none;
     float: right;
     margin: 30px 0 0 0;
-    padding: 0;
+    padding: 0px;
 }
-
 nav li {
     display: inline-block;
     margin-left: 10px;
 }
-
 nav a {
     display: block;
     padding: 8px 18px;
@@ -42,65 +50,55 @@ nav a {
     font-weight: bold;
     border-radius: 20px;
 }
-
 nav a:hover {
     background-color: rgb(200, 121, 60);
     color: rgb(255, 255, 255);
+    transform: scale(1.3);
 }
-
 .current a {
     background-color: rgb(90, 57, 33);
     color: rgb(255, 255, 255);
 }
 
-/* main content */
 main {
-    width: 80%;
-    max-width: 1000px;
+    width: 90%;
     margin: 0 auto;
     padding: 20px;
 }
-
 h1 {
     color: rgb(200, 121, 60);
     border-bottom: 2px solid rgb(246, 224, 200);
 }
-
-h1 p {
-    margin: 0;
-}
-
-/* home page */
 #intro {
     background-color: rgb(255, 255, 255);
     text-align: center;
     padding: 30px;
-    border-radius: 12px;
+    
 }
 
 .mainheading {
     font-size: 22px;
     font-style: italic;
     font-weight: bold;
-    color: rgb(200, 121, 60);
+    color: rgb(205, 125, 63);
     text-align: center;
 }
 
 .conc {
     text-align: center;
     font-weight: bold;
+    font-size: 1.3em;
 }
 
 #hours {
     background-color: rgb(246, 224, 200);
     border: 2px dashed rgb(200, 121, 60);
-    border-radius: 10px;
-    width: 300px;
-    margin: 15px auto;
-    padding: 10px;
+    border-radius: 20px;
+    width: 400px;
+    margin: 25px auto;
+    padding: 10px 20px 20px 9px;
 }
 
-/* tables */
 table {
     width: 100%;
     border-collapse: collapse;
@@ -123,7 +121,6 @@ tr:nth-child(even) {
     background-color: rgb(255, 248, 239);
 }
 
-/* contact page */
 .hours {
     background-color: rgb(246, 224, 200);
     border-radius: 10px;
@@ -131,17 +128,16 @@ tr:nth-child(even) {
 }
 tr:hover{
     color: rgb(196, 159, 24);
+    transform: scale(1.1);
 }
-
-/* footer */
 footer {
     background-color: rgb(90, 57, 33);
+    border-radius: 80px;
     color: rgb(246, 224, 200);
     text-align: center;
     padding: 15px;
 }
 
-/* mobile screens */
 @media (max-width: 700px) {
     header {
         padding: 10px;
@@ -151,7 +147,10 @@ footer {
     header p {
         float: none;
     }
-
+    #logo{
+        position: relative;
+        left:20px;
+    }
     nav ul {
         float: none;
         margin: 10px 0;
