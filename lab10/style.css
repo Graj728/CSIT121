@@ -9,7 +9,7 @@ body {
     background-image: url("w3c-logo-431.webp");
     background-repeat: no-repeat;
     background-size: cover;
-   
+    opacity: 3;
     
 }
 nav{
@@ -56,7 +56,7 @@ li a:hover{
 main, p, h1 {
     padding: 2px 2px 2px 4px;
     margin: 2px;
-   color: black;
+   color:red;
     border-radius: 8px;
     
 }
@@ -68,5 +68,8 @@ p {
     margin-bottom: 25px;
 }
 .sc{
-    color: black;
+    color: red;
+}
+.center{
+    text-align: center;
 }
