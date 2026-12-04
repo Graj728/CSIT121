@@ -1,14 +1,15 @@
 * {
-    color: darkblue;
+   
     box-sizing: border-box;
 }
 
 body {
     margin: 2px;
-    background-color: blanchedalmond;
-    background-image: url("images.png");
+   color: red;
+    background-image: url("w3c-logo-431.webp");
     background-repeat: no-repeat;
     background-size: cover;
+   
     
 }
 nav{
@@ -18,7 +19,7 @@ nav{
 nav a {
     display: block;
     padding: 8px 18px;
-    color: rgb(90, 57, 33);
+    color: rgb(255, 62, 14);
     text-decoration: none;
     font-weight: bold;
     border-radius: 20px;
@@ -37,6 +38,7 @@ li {
 
 a {
     text-decoration: none;
+
 }
 
 .current a {
@@ -54,7 +56,7 @@ li a:hover{
 main, p, h1 {
     padding: 2px 2px 2px 4px;
     margin: 2px;
-    background-color: aliceblue;
+   color: black;
     border-radius: 8px;
     
 }
@@ -64,4 +66,7 @@ p{
 
 p {
     margin-bottom: 25px;
+}
+.sc{
+    color: black;
 }

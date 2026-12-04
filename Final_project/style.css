@@ -7,8 +7,8 @@
 body {
     margin: 0;
     font-family: Georgia, serif,Arial, Helvetica, sans-serif;
-    color: rgb(156, 81, 28);
-    background-color: white;
+    color: rgb(255, 0, 0);
+    background-color: rgb(254, 194, 122);;
     border-radius: 2rem;
 }
 header {
@@ -64,15 +64,18 @@ main {
     width: 90%;
     margin: 0 auto;
     padding: 20px;
+    background-color:rgb(242, 242, 242);
+    text-align: center;
 }
 h1 {
-    color: rgb(200, 121, 60);
-    border-bottom: 2px solid rgb(246, 224, 200);
+    color: rgb(214, 111, 32);
+    border-bottom: 2px solid rgb(223, 132, 35);
 }
 #intro {
-    background-color: rgb(255, 255, 255);
+    background-color: rgb(242, 242, 242);
     text-align: center;
     padding: 30px;
+    border-radius: 80px;
     
 }
 
@@ -80,7 +83,7 @@ h1 {
     font-size: 22px;
     font-style: italic;
     font-weight: bold;
-    color: rgb(205, 125, 63);
+    color: rgb(236, 105, 4);
     text-align: center;
 }
 
@@ -89,6 +92,7 @@ h1 {
     font-weight: bold;
     font-size: 1.3em;
 }
+
 
 #hours {
     background-color: rgb(246, 224, 200);
@@ -130,6 +134,14 @@ tr:hover{
     color: rgb(196, 159, 24);
     transform: scale(1.1);
 }
+#strawberryimg:hover::after{
+    content: url("StrawberryCheesecake.jpg");
+
+    
+   
+    
+    
+}
 footer {
     background-color: rgb(90, 57, 33);
     border-radius: 80px;
@@ -137,6 +149,8 @@ footer {
     text-align: center;
     padding: 15px;
 }
+
+
 
 @media (max-width: 700px) {
     header {
