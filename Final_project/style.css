@@ -135,6 +135,26 @@ tr:hover{
     color: red;
     transform: scale(1.05);
 }
+section{
+    background-color:rgb(255, 255, 255); 
+    margin: 20px;
+    border-radius: 20px;
+    padding: 20px 2px;
+
+}
+section p{
+    text-align: center;
+    padding-bottom: 2px;
+}
+span{
+    box-sizing: border-box;
+    border: 2px solid rgb(169, 255, 169);
+    padding: 2px;
+    background-color: aliceblue;
+    color: red;
+    border-radius: 6px;
+}
+
 footer {
     background-color: rgb(90, 57, 33);
     border-radius: 80px;
