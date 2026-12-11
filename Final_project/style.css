@@ -22,6 +22,35 @@ header p {
     margin: 2px;
     float: left;
 }
+.layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 10px;
+    width: 95%;
+    margin: 0 auto;
+    align-items: start;
+}
+
+.layout main {
+    width: auto;
+    margin: 0;
+}
+
+.layout section {
+    margin: 10px;
+    padding: 10px;
+}
+section{
+    background-color:rgb(255, 255, 255); 
+    margin: 20px;
+    border-radius: 20px;
+    padding: 20px 2px;
+
+}
+section p{
+    text-align: center;
+    padding-bottom: 2px;
+}
 #logo {
     height: 100px;
     float: left;
@@ -135,16 +164,8 @@ tr:hover{
     color: red;
     transform: scale(1.05);
 }
-section{
-    background-color:rgb(255, 255, 255); 
-    margin: 20px;
-    border-radius: 20px;
-    padding: 20px 2px;
-
-}
-section p{
+.rec{
     text-align: center;
-    padding-bottom: 2px;
 }
 span{
     box-sizing: border-box;
@@ -170,6 +191,10 @@ footer {
     }
     header p {
         float: none;
+    }
+    .layout {
+        grid-template-columns: 1fr;
+        width: 95%;
     }
     #logo{
         position: relative;
