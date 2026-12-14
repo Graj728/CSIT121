@@ -95,9 +95,17 @@ section{
 section p{
     text-align: center;
     padding-bottom: 2px;
+   
+    
 }
+
+
 h1 {
     color: rgb(36, 74, 115);
+    border-bottom: 2px solid rgb(158, 222, 195);
+}
+h2{
+     color: rgb(36, 74, 115);
     border-bottom: 2px solid rgb(158, 222, 195);
 }
 #intro {
@@ -132,6 +140,7 @@ h1 {
 table {
     width: 100%;
     border-collapse: collapse;
+    border: 0;
     background-color: rgb(242, 242, 242);
     margin: 20px 0;
     background-image: url(FreshBakes-tranparent.png);
@@ -167,6 +176,8 @@ tr:hover{
 .rec{
     text-align: center;
     font-style: italic;
+    border-bottom: solid rgb(158, 222, 195);
+    margin-bottom: 8px;
 }
 span{
     box-sizing: border-box;
